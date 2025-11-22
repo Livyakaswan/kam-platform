@@ -1,0 +1,52 @@
+========================================
+  HOW TO RUN YOUR KAM PLATFORM
+========================================
+
+STEP 1: Open Terminal 1
+-----------------------
+cd /Users/mac/kam-platform/backend
+source venv/bin/activate
+uvicorn app.main:app --reload --port 8000
+
+(Wait for: "Uvicorn running on http://127.0.0.1:8000")
+(Keep this terminal open!)
+
+
+STEP 2: Open Terminal 2 (NEW WINDOW)
+-------------------------------------
+cd /Users/mac/kam-platform/frontend
+npm install
+npm run dev
+
+(Wait for: "Local: http://localhost:3000/")
+(Keep this terminal open!)
+
+
+STEP 3: Open Your Browser
+--------------------------
+Go to: http://localhost:3000
+
+DONE! 🎉
+
+
+========================================
+  WHAT YOU'LL SEE:
+========================================
+✓ Backend API: http://localhost:8000
+✓ Frontend App: http://localhost:3000
+✓ API Docs: http://localhost:8000/docs
+
+
+========================================
+  TO STOP:
+========================================
+Press Ctrl+C in both terminals
+
+
+========================================
+  MORE HELP:
+========================================
+- START_HERE.md - Visual guide
+- SIMPLE_START.md - Detailed steps
+- LOCAL_DEVELOPMENT.md - Full guide
+
